@@ -1,0 +1,43 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+24
+-sourcepath
+'C:/Users/akash/OneDrive/Documents/NetBeansProjects/loginapp1/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/akash/OneDrive/Documents/NetBeansProjects/loginapp1/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'loginapp1 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'loginapp1 1.0-SNAPSHOT API'
+com.mycompany.loginapp1
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\src\main\java = 1758353277020
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\allclasses-index.html = 1758355722917
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\allpackages-index.html = 1758355722921
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\element-list = 1758355722783
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\help-doc.html = 1758355722959
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\index-all.html = 1758355722945
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\index.html = 1758355722953
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\member-search-index.js = 1758355722928
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\module-search-index.js = 1758355722923
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\overview-tree.html = 1758355722887
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\package-search-index.js = 1758355722925
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\search.html = 1758355722949
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\serialized-form.html = 1758355722854
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\tag-search-index.js = 1758355722930
+C:\Users\akash\OneDrive\Documents\NetBeansProjects\loginapp1\target\reports\apidocs\type-search-index.js = 1758355722926
